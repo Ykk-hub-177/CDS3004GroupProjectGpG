@@ -1,5 +1,6 @@
 # CDS3004 Data Mining Group Project - Mining Steam Store Dynamics & Player Reception
 **Team Members:** Lam Shing Hin 4591801, Yuen Tak Po 4591916
+**GitHub Repository:** https://github.com/Ykk-hub-177/CDS3004GroupProjectGpG/tree/main
 
 ## Project Overview
 
