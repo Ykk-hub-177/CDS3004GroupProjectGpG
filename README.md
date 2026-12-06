@@ -1,5 +1,6 @@
 # CDS3004 Data Mining Group Project - Mining Steam Store Dynamics & Player Reception
 **Team Members:** Lam Shing Hin 4591801, Yuen Tak Po 4591916
+
 **GitHub Repository:** https://github.com/Ykk-hub-177/CDS3004GroupProjectGpG/tree/main
 
 ## Project Overview
@@ -75,7 +76,10 @@ This repository analyses 27,075 Steam games (steam.csv) to understand what makes
 ---
 
 ## Limitations
-** Snapshot Scope: Covers 1997–2019; excludes <20-review titles.
-** Coarse Owners: Interval midpoints mask exact unit sales.
-** Post-Launch Inputs: Playtime requires estimates for new games.
-** Probabilistic Output: 0.708 ROC-AUC guides triage, not certainty.
+**Snapshot Scope:** Covers 1997–2019; excludes <20-review titles.
+
+**Coarse Owners:** Interval midpoints mask exact unit sales.
+
+**Post-Launch Inputs:** Playtime requires estimates for new games.
+
+**Probabilistic Output:** 0.708 ROC-AUC guides triage, not certainty.
